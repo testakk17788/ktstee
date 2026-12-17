@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="home">
+        <nav>
+            <a href="#home">Music Room</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О нас</a>
+            <a href="#order">Заказ</a>
+        </nav>
+        <div class="hero">🎸</div>
+        <h1>Music Room</h1>
+        <p>Найди инструмент для своей музыки.</p>
+        <a class="button" href="#catalog">Смотреть каталог</a>
+    </section>
+
+    <section id="catalog">
+        <h2>Каталог инструментов</h2>
+        <div class="cards">
+            <div class="card"><span>🎸</span><h3>Гитара</h3><p>8 000 ₽</p><a href="#order">Заказать</a></div>
+            <div class="card"><span>🎹</span><h3>Синтезатор</h3><p>15 000 ₽</p><a href="#order">Заказать</a></div>
+            <div class="card"><span>🥁</span><h3>Барабан</h3><p>5 000 ₽</p><a href="#order">Заказать</a></div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>О магазине</h2>
+        <p>Music Room — магазин музыкальных инструментов для начинающих и опытных музыкантов.</p>
+        <p>Мы поможем выбрать инструмент, с которым захочется играть каждый день.</p>
+    </section>
+
+    <section id="benefits">
+        <h2>Наши преимущества</h2>
+        <div class="cards">
+            <div class="card"><span>♫</span><h3>Выбор</h3><p>Инструменты на любой вкус</p></div>
+            <div class="card"><span>✓</span><h3>Качество</h3><p>Проверенные инструменты</p></div>
+            <div class="card"><span>♡</span><h3>Помощь</h3><p>Советы при покупке</p></div>
+        </div>
+    </section>
+
+    <section id="order">
+        <h2>Оставить заявку</h2>
+        <form>
+            <label for="name">Ваше имя</label>
+            <input id="name" required>
+            <label for="email">Электронная почта</label>
+            <input id="email" type="email" required>
+            <label for="instrument">Инструмент</label>
+            <select id="instrument"><option>Гитара</option><option>Синтезатор</option><option>Барабан</option></select>
+            <button type="submit">Отправить</button>
+        </form>
+        <p>Учебная форма — заявки не отправляются.</p>
+        <footer>Music Room · Учебный проект</footer>
+    </section>
+</body>
+</html>
